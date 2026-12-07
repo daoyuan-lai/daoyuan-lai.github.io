@@ -79,18 +79,13 @@
         justify-content: space-between;
         align-items: baseline;
         gap: 18px;
-        padding: 7px 0;
-        border-bottom: 1px solid #efefef;
+        padding: 4px 0;
+        color: #000;
+        font-weight: 400;
     }
-    ul.cv-list li:last-child { border-bottom: none; }
-    ul.cv-list .what strong { font-weight: 600; }
-    ul.cv-list .where { color: #555; }
-    ul.cv-list .loc { color: var(--dark-gray); font-size: 13.5px; }
-    ul.cv-list time {
-        white-space: nowrap;
-        color: var(--dark-gray);
-        font-size: 14px;
-    }
+    ul.cv-list .where, ul.cv-list .loc, ul.cv-list time { color: #000; font-weight: 400; }
+    ul.cv-list time { white-space: nowrap; font-size: inherit; }
+    ul.cv-list a { color: #000; }
 
     /* Publications */
     .pub-venue { font-style: italic; color: #333; }
@@ -308,19 +303,19 @@
     <div class="section-title">Work Experience</div>
     <ul class="cv-list">
         <li>
-            <span class="what"><strong>Postdoctoral Research Scientist</strong>, <span class="where">Departments of Nephrology and Biostatistics, <a href="https://www.cuimc.columbia.edu/">Columbia University Irving Medical Center</a></span> <span class="loc">New York, USA</span></span>
+            <span class="what">Postdoctoral Research Scientist, <span class="where">Departments of Nephrology and Biostatistics, <a href="https://www.cuimc.columbia.edu/">Columbia University Irving Medical Center</a></span>, <span class="loc">New York, USA</span></span>
             <time>2026–Present</time>
         </li>
         <li>
-            <span class="what"><strong>Warren Alpert Computational Biology and AI Network Postdoctoral Fellow</strong>, <span class="where"><a href="https://www.ucla.edu/">University of California, Los Angeles</a></span></span>
+            <span class="what">Warren Alpert Computational Biology and AI Network Postdoctoral Fellow, <span class="where"><a href="https://www.ucla.edu/">University of California, Los Angeles</a></span></span>
             <time>2026–Present</time>
         </li>
         <li>
-            <span class="what"><strong>Visiting Student</strong>, <span class="where">Department of Biostatistics, <a href="https://www.columbia.edu/">Columbia University Irving Medical Center</a></span> <span class="loc">New York, USA</span></span>
+            <span class="what">Visiting Student, <span class="where">Department of Biostatistics, <a href="https://www.columbia.edu/">Columbia University Irving Medical Center</a></span>, <span class="loc">New York, USA</span></span>
             <time>Mar. 2024–Sep. 2024</time>
         </li>
         <li>
-            <span class="what"><strong>Research Intern</strong>, <span class="where">Global Statistics and Data Science Department, <a href="https://www.beigene.com/">BeiGene Inc.</a></span> <span class="loc">Shanghai, China</span></span>
+            <span class="what">Research Intern, <span class="where">Global Statistics and Data Science Department, <a href="https://www.beigene.com/">BeiGene Inc.</a></span>, <span class="loc">Shanghai, China</span></span>
             <time>Jul. 2023–Dec. 2023</time>
         </li>
     </ul>
@@ -331,11 +326,11 @@
     <div class="section-title">Education</div>
     <ul class="cv-list">
         <li>
-            <span class="what"><strong>Ph.D. in <a href="https://saasweb.hku.hk/">Statistics</a></strong>, <span class="where"><a href="https://www.hku.hk/">The University of Hong Kong</a> (HKU)</span></span>
+            <span class="what">Ph.D. in <a href="https://saasweb.hku.hk/">Statistics</a>, <span class="where"><a href="https://www.hku.hk/">The University of Hong Kong</a> (HKU)</span></span>
             <time>2020–2025</time>
         </li>
         <li>
-            <span class="what"><strong>B.S. in <a href="https://stat-ds.sustech.edu.cn/?lang=en-us">Statistics</a></strong>, <span class="where"><a href="https://www.sustech.edu.cn/en/">Southern University of Science and Technology</a> (SUSTech)</span></span>
+            <span class="what">B.S. in <a href="https://stat-ds.sustech.edu.cn/?lang=en-us">Statistics</a>, <span class="where"><a href="https://www.sustech.edu.cn/en/">Southern University of Science and Technology</a> (SUSTech)</span></span>
             <time>2016–2020</time>
         </li>
     </ul>
@@ -346,19 +341,19 @@
     <div class="section-title">Selected Awards and Honors</div>
     <ul class="cv-list">
         <li>
-            <span class="what"><a href="https://imstat.org/2026/04/29/recipients-of-the-2026-ims-new-researcher-travel-awards-announced/"><strong>IMS New Researcher Travel Award</strong></a>, <span class="where">Institute of Mathematical Statistics</span></span>
+            <span class="what"><a href="https://imstat.org/2026/04/29/recipients-of-the-2026-ims-new-researcher-travel-awards-announced/">IMS New Researcher Travel Award</a>, <span class="where">Institute of Mathematical Statistics</span></span>
             <time>2026</time>
         </li>
         <li>
-            <span class="what"><a href="https://community.amstat.org/biop/awards/pastwinners#JSM_Paper"><strong>Biopharmaceutical Section Student Paper Award</strong></a>, <span class="where">American Statistical Association</span></span>
+            <span class="what"><a href="https://community.amstat.org/biop/awards/pastwinners#JSM_Paper">Biopharmaceutical Section Student Paper Award</a>, <span class="where">American Statistical Association</span></span>
             <time>2025</time>
         </li>
         <li>
-            <span class="what"><strong>Poster Award</strong>, <span class="where">International Chinese Statistical Association China Conference</span></span>
+            <span class="what">Poster Award, <span class="where">International Chinese Statistical Association China Conference</span></span>
             <time>2025</time>
         </li>
         <li>
-            <span class="what"><strong>Early Career Travel Award</strong>, <span class="where">American Statistical Association</span></span>
+            <span class="what">Early Career Travel Award, <span class="where">American Statistical Association</span></span>
             <time>2025</time>
         </li>
     </ul>
@@ -369,15 +364,15 @@
     <div class="section-title">Invited Talks</div>
     <ul class="cv-list">
         <li>
-            <span class="what">American Statistical Association (ASA) Section on Statistical Learning and Data Science <span class="loc">New York, USA</span></span>
+            <span class="what">American Statistical Association (ASA) Section on Statistical Learning and Data Science, <span class="loc">New York, USA</span></span>
             <time>2026</time>
         </li>
         <li>
-            <span class="what">Joint Statistical Meetings (JSM) <span class="loc">Nashville, USA</span></span>
+            <span class="what">Joint Statistical Meetings (JSM), <span class="loc">Nashville, USA</span></span>
             <time>2025</time>
         </li>
         <li>
-            <span class="what">BeiGene Intern Tech Talk <span class="loc">Shanghai, China</span></span>
+            <span class="what">BeiGene Intern Tech Talk, <span class="loc">Shanghai, China</span></span>
             <time>2023</time>
         </li>
     </ul>
@@ -386,7 +381,7 @@
 <!-- ============ TEACHING ============ -->
 <div class="sec-wrapper" id="teaching">
     <div class="section-title">Teaching</div>
-    <div style="color:#555; margin-bottom:4px;">The University of Hong Kong (HKU)</div>
+    <div style="margin-bottom:4px; font-weight:400;">The University of Hong Kong (HKU)</div>
     <ul class="cv-list">
         <li>
             <span class="what"><a href="https://webapp.science.hku.hk/sr4/servlet/enquiry?Type=Course&course_code=STAT3902">STAT3902 Statistical Models</a></span>
