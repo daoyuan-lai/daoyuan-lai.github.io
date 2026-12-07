@@ -1,0 +1,148 @@
+/* Layout and typography adapted from Pingchuan Ma's homepage template
+   (https://github.com/PingchuanMa/PingchuanMa.github.io) */
+
+:root {
+  --accent: #750014;
+  --dark-gray: #8a8b8c;
+  --text: black;
+  --page-width: 768px;
+  --font-size: 14px;
+  --mobile-font-size: 16px;
+  --line-height: 24px;
+  --mobile-line-height: 26px;
+  --section-title-font-size: 20px;
+  --mobile-section-title-font-size: 22px;
+  --name-font-size: 32px;
+}
+
+@font-face {
+  font-family: 'Lato';
+  src: url('fonts/Lato-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: 'Lato';
+  src: url('fonts/Lato-Bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: bold;
+}
+
+body {
+  font-family: "Lato", "Helvetica Neue", Ubuntu, Arial, PingFang, SimHei, sans-serif;
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+  color: var(--text);
+  font-weight: normal;
+  background: white;
+}
+
+body .container-fluid { max-width: var(--page-width); }
+
+body .row {
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+a, a:hover { color: var(--accent); }
+a { text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.section-item { margin-top: 20px; }
+.section-head { margin-top: 30px; }
+
+.section-title {
+  font-weight: normal;
+  font-size: var(--section-title-font-size);
+  line-height: var(--line-height);
+  display: inline-block;
+}
+
+.col-wrapper {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.sec-wrapper { margin-top: 30px; }
+
+.section-sub {
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+  color: var(--dark-gray);
+}
+
+@media (max-width: 767.98px) {
+  body {
+    font-size: var(--mobile-font-size);
+    line-height: var(--mobile-line-height);
+  }
+  .section-title {
+    font-size: var(--mobile-section-title-font-size);
+    line-height: var(--mobile-line-height);
+  }
+}
+
+/* Home */
+.home-wrapper .picture img {
+  width: 100%;
+  max-width: 200px;
+  margin-right: 40px;
+}
+.home-wrapper .description { margin-top: 30px; }
+.home-wrapper .description .name {
+  font-size: var(--name-font-size);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+.home-wrapper .social { margin-top: 10px; }
+
+/* Publications */
+.pub-wrapper .section-item {
+  margin-top: 15px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.pub-wrapper a { color: var(--text); }
+.pub-wrapper .title a { font-weight: bold; }
+.pub-wrapper .link .venue { font-weight: bold; }
+.pub-wrapper .authors { color: var(--dark-gray); }
+.pub-wrapper .authors me { font-weight: bold; }
+.pub-wrapper .figure img {
+  max-width: 240px;
+  width: 100%;
+}
+@media (min-width: 768px) {
+  .pub-wrapper .figure { width: 240px; }
+}
+@media (max-width: 767.98px) {
+  .pub-wrapper .figure { margin-bottom: 10px; }
+}
+
+/* Education, experience and list sections */
+.exp-wrapper .title a { font-weight: bold; }
+.exp-wrapper .title { font-weight: bold; }
+.exp-wrapper a, .exp-wrapper a:hover { color: var(--text); }
+.exp-wrapper .time { text-align: right; }
+.exp-wrapper .location { color: var(--dark-gray); }
+.list-wrapper .section-item { margin-top: 4px; }
+.list-wrapper .section-head + .section-item { margin-top: 16px; }
+@media (max-width: 767.98px) {
+  .exp-wrapper .time {
+    text-align: left;
+    color: var(--dark-gray);
+  }
+  .exp-wrapper .location { display: none; }
+}
+
+/* Footer */
+.citation {
+  font-size: 12px;
+  line-height: 18px;
+  margin-top: 40px;
+  margin-bottom: 30px;
+  color: var(--dark-gray);
+}
+.citation p { margin-bottom: 0; }
